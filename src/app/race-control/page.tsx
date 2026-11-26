@@ -579,7 +579,7 @@ function lockoutLabel(value: string | null) {
       adelaide: {
         name: "Adelaide Grand Final",
         full_name: "2026 bp Adelaide Grand Final",
-        lockout_at: "2026-11-26T09:00:00+10:30",
+        lockout_at: "2026-11-27T16:20:00+10:30",
         manual_lock: false,
         is_open_event: shouldOpen,
         number_of_races: 3,

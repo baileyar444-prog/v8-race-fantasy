@@ -107,8 +107,8 @@ export function ProfileMenu() {
         <Link href="/onboarding" className="block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white/10">
           Garage setup
         </Link>
-        <Link href="/pick-team" className="block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white/10">
-          Edit team
+        <Link href="/leaderboard" className="block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white/10">
+          Your final 2026 rank
         </Link>
         <Link href="/team-history" className="block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white/10">
           History
@@ -119,8 +119,8 @@ export function ProfileMenu() {
         <Link href="/story-assets" className="block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white/10">
           Story assets
         </Link>
-        <Link href="/round-preview" className="block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white/10">
-          Round preview
+        <Link href="/leaderboard?event=adelaide" className="block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white/10">
+          Adelaide Grand Final results
         </Link>
         <Link href="/drivers" className="block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white/10">
           Driver stats

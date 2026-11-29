@@ -6,12 +6,11 @@ import { createClient } from "@/lib/supabase/browser";
 
 const publicNav = [
   ["Home", "/"],
-  ["Drivers", "/drivers"],
-  ["Pick Team", "/pick-team"],
-  ["History", "/team-history"],
+  ["2026 Results", "/leaderboard"],
+  ["My History", "/team-history"],
+  ["Adelaide", "/leaderboard?event=adelaide"],
   ["Leagues", "/leagues"],
-  ["Leaderboard", "/leaderboard"],
-  ["Preview", "/round-preview"],
+  ["Drivers", "/drivers"],
   ["Community", "/community"]
 ];
 

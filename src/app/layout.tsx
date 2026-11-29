@@ -4,7 +4,7 @@ import { AppShell } from "@/components/AppShell";
 
 export const metadata: Metadata = {
   title: "V8 Race Fantasy",
-  description: "Free-to-play V8 Race Fantasy game.",
+  description: "The 2026 V8 Race Fantasy season is complete. Meet our inaugural champion, see the final leaderboard and your rank, and join us for a bigger 2027.",
   icons: {
     icon: [
       { url: "/favicon.ico" },

@@ -16,6 +16,7 @@ type EventRow = {
   slug: string;
   name: string;
   sort_order: number;
+  event_multiplier: number;
 };
 
 type ScoreRow = {
@@ -191,7 +192,7 @@ export function Season2026Finale() {
       try {
         const [authResponse, eventsResponse, profilesResponse, teamsResponse] = await Promise.all([
           supabase.auth.getUser(),
-          supabase.from("events").select("id,slug,name,sort_order").in("slug", [...upcomingEventSlugs]),
+          supabase.from("events").select("id,slug,name,sort_order,event_multiplier").in("slug", [...upcomingEventSlugs]),
           supabase.from("profiles").select("id,garage_name,display_name"),
           supabase.from("fantasy_teams").select("user_id,event_id")
         ]);
@@ -317,7 +318,7 @@ export function Season2026Finale() {
               const event = eventById.get(pick.event_id);
               if (!event) continue;
               const base = Number(pick.base_driver_score);
-              const eventMultiplier = event.slug === "adelaide" ? 2 : 1;
+              const eventMultiplier = Number(event.event_multiplier ?? 1);
               const captainBoost = pick.is_captain
                 ? Number(pick.final_driver_score) - base * eventMultiplier
                 : 0;

@@ -389,9 +389,9 @@ export function LeaderboardClient() {
     <div className="space-y-3 sm:space-y-6">
       <PageHeader
         eyebrow={league ? `League: ${league.share_code}` : "Overall and event ladders"}
-        title={league ? league.name : "Leaderboard"}
+        title={league ? league.name : "2026 Final Leaderboard"}
       >
-        View the overall ladder or switch to a specific event leaderboard. Event pages show who won that round.
+        The inaugural 2026 season is complete. All seven rounds have been scored. See the final championship standings or switch to an individual round.
       </PageHeader>
 
       {errorMessage ? <div className="error">{errorMessage}</div> : null}

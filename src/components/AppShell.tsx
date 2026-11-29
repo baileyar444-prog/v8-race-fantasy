@@ -18,7 +18,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             />
             <div>
               <div className="truncate text-sm sm:text-base">V8 Race Fantasy</div>
-              <div className="hidden text-xs text-track-muted sm:block">Free-to-play fantasy racing</div>
+              <div className="hidden text-xs text-track-muted sm:block">2026 season complete · See you in 2027</div>
             </div>
           </Link>
 
@@ -45,10 +45,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <nav className="fixed bottom-0 left-0 right-0 z-50 border-t border-white/10 bg-[#0b1220]/95 px-2 pb-[calc(.55rem+env(safe-area-inset-bottom))] pt-2 backdrop-blur-xl lg:hidden">
         <div className="mx-auto grid max-w-xl grid-cols-5 gap-1 text-center text-[10px] font-black sm:gap-2 sm:text-[11px]">
           <Link className="rounded-xl bg-white/5 px-1 py-2 hover:bg-white/10 sm:rounded-2xl sm:px-2 sm:py-3" href="/">Home</Link>
-          <Link className="rounded-xl bg-track-orange/20 px-1 py-2 text-orange-100 hover:bg-track-orange/30 sm:rounded-2xl sm:px-2 sm:py-3" href="/pick-team">Pick</Link>
-          <Link className="rounded-xl bg-white/5 px-1 py-2 hover:bg-white/10 sm:rounded-2xl sm:px-2 sm:py-3" href="/drivers">Drivers</Link>
+          <Link className="rounded-xl bg-track-orange/20 px-1 py-2 text-orange-100 hover:bg-track-orange/30 sm:rounded-2xl sm:px-2 sm:py-3" href="/leaderboard">Results</Link>
+          <Link className="rounded-xl bg-white/5 px-1 py-2 hover:bg-white/10 sm:rounded-2xl sm:px-2 sm:py-3" href="/team-history">History</Link>
           <Link className="rounded-xl bg-white/5 px-1 py-2 hover:bg-white/10 sm:rounded-2xl sm:px-2 sm:py-3" href="/leagues">Leagues</Link>
-          <Link className="rounded-xl bg-white/5 px-1 py-2 hover:bg-white/10 sm:rounded-2xl sm:px-2 sm:py-3" href="/leaderboard">Ladder</Link>
+          <Link className="rounded-xl bg-white/5 px-1 py-2 hover:bg-white/10 sm:rounded-2xl sm:px-2 sm:py-3" href="/drivers">Drivers</Link>
         </div>
       </nav>
     </div>
